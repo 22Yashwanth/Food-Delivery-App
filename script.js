@@ -1,7 +1,7 @@
 const menu = [
   { id: 'bowl', name: 'Harvest bowl', description: 'Roasted veg, avocado, grains and tahini.', price: 289, emoji: '🥗' },
-  { id: 'pizza', name: 'Garden pizza', description: 'Tomato, basil, mozzarella and bright greens.', price: 349, emoji: '🍕' },
-  { id: 'burger', name: 'Crispy stack', description: 'Golden chicken, slaw and house pickles.', price: 269, emoji: '🍔' }
+  { id: 'pizza', name: 'Pizza', description: 'Tomato, basil, mozzarella and bright greens.', price: 250, emoji: '🍕' },
+  { id: 'burger', name: 'Burger', description: 'Golden chicken, slaw and house pickles.', price: 120, emoji: '🍔' }
 ];
 
 const cart = [];
